@@ -14,7 +14,7 @@
       "icon": "phone",
       "label": "Phone",
       "value": "+91 87140 03064",
-      "href": "tel:+918714003064"
+      "href": "tel:+91 8714003064"
     },
     {
       "icon": "phone",
@@ -45,8 +45,7 @@
   "open_to": [
     "System Administrator and IT Officer roles across Windows and Linux environments",
     "Cloud infrastructure and DevOps positions — AWS, DigitalOcean, Terraform",
-    "Server, hosting and network administration work",
-    "Conversations about infrastructure, even when there's no role attached"
+    "Server, hosting and network administration work"
   ],
   "response_heading": "Response time",
   "response": "Email is the most reliable way to reach me — I usually reply within a day. For anything urgent, phone works better.",

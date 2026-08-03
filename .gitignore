@@ -1,0 +1,36 @@
+# ============================================================================
+#  Files that must never reach the repository.
+#
+#  Anything committed here becomes publicly downloadable at a guessable URL
+#  and stays in git history even if deleted later. These entries are all
+#  leftovers from drafting the site — nothing here is referenced by any page.
+# ============================================================================
+
+# Old photo crops and variants. Only assets/profile.jpg is used.
+assets/profile-alt.jpg
+assets/febin-about.jpg
+assets/febin-about-v2.jpg
+assets/febin-hero.jpg
+assets/febin-hero-v2.jpg
+assets/febin-hero-v3.jpg
+assets/febin-photo.png
+
+# Superseded résumé. The live one is assets/Febin-Jose-Resume.pdf, which has
+# had its metadata stripped. These two still say "Author: python-docx".
+assets/Febin_Jose_Resume.pdf
+assets/Febin_Jose_Resume_clean.pdf
+
+# One-time local helper. No reason to publish it.
+cleanup.bat
+
+# Windows / editor noise
+Thumbs.db
+desktop.ini
+ehthumbs.db
+*.tmp
+*~
+.vscode/
+.idea/
+
+# macOS, in case you ever open this elsewhere
+.DS_Store

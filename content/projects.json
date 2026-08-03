@@ -1,0 +1,20 @@
+{
+  "eyebrow": "Self-learning & projects",
+  "heading": "AWS infrastructure with Terraform",
+  "intro": "A hands-on learning project to move from clicking through consoles to declaring infrastructure as code.",
+  "items": [
+    {
+      "title": "AWS Infrastructure with Terraform",
+      "bullets": [
+        "Built as a hands-on learning project to understand Terraform IaC and AWS infrastructure end to end.",
+        "Provisioned a VPC with public and private subnets, an EC2 instance and a database layer, with IAM roles and remote S3 state with locking.",
+        "Designed subnet routing and security groups so the database is only reachable from the application layer, not the public internet.",
+        "Used AI-assisted development to accelerate Terraform scripting and troubleshooting, while personally handling architecture decisions, deployment and configuration.",
+        "Explored serverless and secure networking concepts as part of ongoing DevOps upskilling."
+      ],
+      "tags": ["Terraform", "AWS VPC", "EC2", "IAM", "S3 remote state", "Security groups"],
+      "link": "https://github.com/febin8jose/aws-secure-serverless-infra-using-Terraform",
+      "link_label": "View on GitHub"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "eyebrow": "Experience",
+  "heading": "Professional experience",
+  "jobs": [
+    {
+      "role": "IT Officer / System Administrator",
+      "org": "Group Meeran Pvt Ltd",
+      "period": "Jan 2023 – Present",
+      "location": "Kerala, India",
+      "bullets": [
+        "Managed a mixed estate of 13 servers — 3 base, 6 Windows Server, 4 Ubuntu Linux — covering installation, configuration, patching and security.",
+        "Administered on-premise Active Directory: user and group creation, password resets, and Group Policy including wallpaper and security policies.",
+        "Managed Microsoft 365 — mailbox creation, password resets, authentication, mail flow checks, forwarding, and DKIM/DMARC/SPF configuration; performed mailbox backups via Outlook.",
+        "Configured and managed the FortiGate firewall — firewall rules, VPN user creation and network access policies to secure connectivity.",
+        "Deployed and managed K7 Endpoint Security via console — installation, endpoint group creation and security policy configuration.",
+        "Configured Acronis Backup — installation, backup policy creation, scheduling and restore operations.",
+        "Provisioned and managed cloud infrastructure — AWS EC2, DigitalOcean droplets (creation, resize, snapshots) and Hostinger VPS setup.",
+        "Handled domain and hosting via GoDaddy — domain purchase, DNS record management and WordPress hosting.",
+        "Hosted and maintained 5+ company websites — Nginx configuration, SSL installation and renewal, ongoing maintenance.",
+        "Performed SSL certificate renewal and server maintenance on Dockerized environments.",
+        "Built and hosted websites and a company web application using AI-assisted development tools, and automated routine workflows.",
+        "Provided L1/L2 technical support — device provisioning, printer and scanner issues, software and user issue resolution.",
+        "Managed IT asset inventory — tracking hardware, devices and software licences across the organisation."
+      ]
+    }
+  ],
+  "achievements_heading": "Key achievements",
+  "achievements": [
+    {
+      "title": "Consistent uptime across 13 servers",
+      "text": "Proactive monitoring, patching and quick issue resolution across the mixed Windows and Linux estate."
+    },
+    {
+      "title": "Secured company connectivity",
+      "text": "Managed FortiGate firewall rules, VPN access and network policies protecting internal and remote access."
+    },
+    {
+      "title": "Dependable backup coverage",
+      "text": "Acronis policies plus DigitalOcean snapshots, with successful restores performed on demand."
+    },
+    {
+      "title": "Company-wide endpoint protection",
+      "text": "Deployed and centrally managed K7 across all company devices, improving overall endpoint security posture."
+    }
+  ]
+}

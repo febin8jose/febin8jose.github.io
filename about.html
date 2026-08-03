@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>About — Febin Jose</title>
+<meta name="description" content="About Febin Jose — System Administrator based in Kerala, India, with 3+ years of experience in IT operations, cloud infrastructure and web hosting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="about">
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="nav__brand" href="index.html"><span class="mark" data-brand-initials>FJ</span> <span data-brand-name>Febin Jose</span></a>
+    <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span></button>
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="is-active">About</a></li>
+      <li><a href="skills.html">Skills &amp; Experience</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container hero__grid">
+      <div>
+        <span class="eyebrow" id="about-eyebrow"></span>
+        <h1 id="about-headline">About Febin Jose</h1>
+        <p class="hero__desc" id="about-intro"></p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="assets/Febin-Jose-Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+          <a class="btn btn--ghost" href="skills.html">See my skills</a>
+        </div>
+      </div>
+      <figure class="hero__photo">
+        <img id="about-photo" src="assets/profile.jpg" alt="Febin Jose" width="340" height="460">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container">
+      <div class="grid grid--2" style="gap:56px;align-items:start">
+        <div class="reveal">
+          <h2 id="about-story-heading"></h2>
+          <div id="about-story"></div>
+        </div>
+
+        <div class="reveal">
+          <h2>At a glance</h2>
+          <div class="grid grid--2" id="about-stats" style="gap:16px;margin-bottom:26px"></div>
+
+          <h3 id="about-learning-heading" style="margin-top:6px"></h3>
+          <ul class="tags tags--accent" id="about-learning" style="margin-bottom:24px"></ul>
+
+          <h3 id="about-languages-heading"></h3>
+          <ul class="tags" id="about-languages"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow" id="edu-eyebrow"></span>
+        <h2 id="edu-heading"></h2>
+      </div>
+      <div class="grid grid--3" id="edu-grid"></div>
+      <p class="lead reveal" id="edu-progress" style="margin-top:28px"></p>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container">
+      <div class="cta reveal">
+        <div>
+          <h2 id="about-cta-heading"></h2>
+          <p id="about-cta-text"></p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="skills.html" id="about-cta-button">Skills &amp; experience</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container inner">
+    <span>&copy; <span data-year>2026</span> <span data-brand-name>Febin Jose</span> · <span data-footer-location>Kerala, India</span></span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="skills.html">Skills</a>
+      <a href="contact.html">Contact</a>
+      <a data-linkedin href="https://linkedin.com/in/febin-jose-129191232" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/render.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

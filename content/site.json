@@ -1,0 +1,32 @@
+{
+  "name": "Febin Jose",
+  "initials": "FJ",
+  "eyebrow": "System Administrator",
+  "headline": "Keeping infrastructure reliable, secure and running.",
+  "headline_highlight": "reliable",
+  "subrole": "Cloud · Web Infrastructure · AI-Assisted Development",
+  "intro": "I manage a 13-server estate across Windows and Ubuntu Linux at Group Meeran Pvt Ltd — from Active Directory and Microsoft 365 to FortiGate firewalls, backups and cloud infrastructure on AWS and DigitalOcean. Recently extending that foundation into Terraform and AI-assisted web delivery.",
+  "photo": "/assets/profile.jpg",
+  "photo_alt": "Portrait of Febin Jose",
+  "resume": "/assets/Febin-Jose-Resume.pdf",
+  "location": "Kerala, India",
+  "linkedin": "https://linkedin.com/in/febin-jose-129191232",
+  "github": "https://github.com/febin8jose",
+  "stats": [
+    {
+      "value": "3+",
+      "label": "Years experience"
+    },
+    {
+      "value": "13",
+      "label": "Servers managed"
+    },
+    {
+      "value": "5+",
+      "label": "Live websites hosted"
+    }
+  ],
+  "cta_heading": "Let's talk infrastructure.",
+  "cta_text": "Open to conversations about system administration, cloud and DevOps roles.",
+  "cta_button": "Contact me"
+}

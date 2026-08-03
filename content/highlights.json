@@ -1,0 +1,18 @@
+{
+  "eyebrow": "Selected outcomes",
+  "heading": "Results that mattered",
+  "items": [
+    {
+      "title": "Reliable uptime across 13 servers",
+      "text": "Proactive monitoring, scheduled patching and fast issue resolution kept the mixed Windows/Linux estate consistently available."
+    },
+    {
+      "title": "Centralised endpoint security",
+      "text": "Deployed K7 Endpoint Security company-wide via console, with group-based policy management across all devices."
+    },
+    {
+      "title": "Lower website cost & delivery time",
+      "text": "Used AI-assisted development to build and host company web applications, cutting both spend and turnaround."
+    }
+  ]
+}

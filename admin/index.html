@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Content editor — Febin Jose</title>
+</head>
+<body>
+
+<!-- Refuse to run inside a frame. This page has a token entry field, so a
+     framed copy of it is a UI-redress target. GitHub Pages cannot send
+     X-Frame-Options and frame-ancestors is ignored in a <meta> tag, so this
+     is the only available defence. -->
+<script>
+  if (window.top !== window.self) { window.top.location = window.self.location; }
+</script>
+
+<!-- Sveltia CMS. Configuration is in config.yml next to this file.
+
+     The version is PINNED on purpose. An unpinned "@sveltia/cms" URL resolves
+     to whatever was published to npm most recently, and this page is where a
+     GitHub write token gets typed and stored — so a bad release would land in
+     the browser holding that token, with no action needed from you.
+
+     RECOMMENDED HARDENING — self-host the file so no CDN is in the trust path:
+
+       npm pack @sveltia/cms@0.177.1
+       tar -xzf sveltia-cms-0.177.1.tgz
+       copy package\dist\sveltia-cms.js admin\sveltia-cms.js
+
+     then replace the script tag below with:
+
+       <script src="sveltia-cms.js" type="module"></script>
+
+     Upgrading then becomes a deliberate, reviewable commit instead of
+     something that happens to you silently. See SECURITY.md. -->
+<script src="https://unpkg.com/@sveltia/cms@0.177.1/dist/sveltia-cms.js" type="module"></script>
+
+</body>
+</html>

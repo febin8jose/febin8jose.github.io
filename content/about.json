@@ -1,0 +1,22 @@
+{
+  "eyebrow": "About me",
+  "headline": "From helpdesk tickets to cloud infrastructure.",
+  "intro": "I'm a System Administrator based in Kerala, India. For the past three years I've run day-to-day IT operations at Group Meeran Pvt Ltd — the servers, the network, the mailboxes, the backups, and the person people call when something stops working.",
+  "photo": "/assets/profile.jpg",
+  "photo_alt": "Febin Jose",
+  "story_heading": "How I work",
+  "story": [
+    "My background is infrastructure first. I learned this job by being responsible for things that could not go down — a mixed estate of 13 servers, company email, firewall and VPN access, and the backups that everything depends on if a bad day ever happens.",
+    "That means I care about the unglamorous parts: patching on a schedule, testing restores instead of assuming they work, documenting what changed, and keeping access tight. Most of the value in this role comes from problems users never find out about.",
+    "More recently I've been pushing past manual administration. Terraform changed how I think about provisioning — describing infrastructure once, reviewing it like code, and rebuilding it the same way every time. I use AI-assisted development in the same spirit: it speeds up scripting and troubleshooting, while the architecture decisions and the deployment stay mine."
+  ],
+  "stats": [
+    { "value": "3+", "label": "Years in IT operations" },
+    { "value": "13", "label": "Servers under management" },
+    { "value": "5+", "label": "Live websites hosted" },
+    { "value": "4", "label": "Languages spoken" }
+  ],
+  "cta_heading": "Want the full detail?",
+  "cta_text": "The skills page breaks down every platform and tool I work with, plus my experience at Group Meeran.",
+  "cta_button": "Skills & experience"
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Contact — Febin Jose</title>
+<meta name="description" content="Get in touch with Febin Jose — System Administrator based in Kerala, India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="contact">
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="nav__brand" href="index.html"><span class="mark" data-brand-initials>FJ</span> <span data-brand-name>Febin Jose</span></a>
+    <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span></button>
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills &amp; Experience</a></li>
+      <li><a href="contact.html" class="is-active">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow" id="contact-eyebrow"></span>
+        <h1 id="contact-headline" style="font-size:clamp(2rem,4vw,2.9rem)">Let's get in touch</h1>
+        <p id="contact-intro"></p>
+      </div>
+
+      <div class="grid grid--2" style="gap:48px;align-items:start">
+
+        <!-- Direct details -->
+        <div class="reveal">
+          <h3 id="channels-heading" style="margin-bottom:18px"></h3>
+          <ul class="contact-list" id="channels"></ul>
+          <div class="btn-row" style="margin-top:22px">
+            <a class="btn btn--ghost" id="contact-resume" href="assets/Febin-Jose-Resume.pdf" target="_blank" rel="noopener">Download résumé (PDF)</a>
+          </div>
+        </div>
+
+        <!-- Availability -->
+        <div class="reveal">
+          <div class="card" style="padding:30px">
+            <h3 id="open-heading" style="margin-bottom:14px"></h3>
+            <ul class="bullets" id="open-to" style="margin-bottom:22px"></ul>
+
+            <h3 id="response-heading" style="margin-bottom:12px"></h3>
+            <p id="response-text" style="color:var(--text-muted);font-size:.94rem;margin-bottom:22px"></p>
+
+            <h3 id="based-heading" style="margin-bottom:12px"></h3>
+            <p id="based-text" style="color:var(--text-muted);font-size:.94rem;margin:0"></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container inner">
+    <span>&copy; <span data-year>2026</span> <span data-brand-name>Febin Jose</span> · <span data-footer-location>Kerala, India</span></span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a data-linkedin href="https://linkedin.com/in/febin-jose-129191232" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/render.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

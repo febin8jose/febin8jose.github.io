@@ -1,0 +1,27 @@
+{
+  "eyebrow": "What I do",
+  "heading": "End-to-end IT operations",
+  "intro": "Four areas where I spend most of my time — and where I've built the deepest hands-on experience.",
+  "items": [
+    {
+      "icon": "server",
+      "title": "Server administration",
+      "text": "13 servers — 3 base, 6 Windows Server, 4 Ubuntu Linux. Installation, configuration, patching and security hardening."
+    },
+    {
+      "icon": "shield",
+      "title": "Security & network",
+      "text": "FortiGate firewall rules and VPN, K7 endpoint security across all devices, Acronis backup policies and restores."
+    },
+    {
+      "icon": "cloud",
+      "title": "Cloud infrastructure",
+      "text": "AWS EC2, VPC, IAM and S3. DigitalOcean droplets, resizing and snapshots. Hostinger VPS and Oracle Cloud."
+    },
+    {
+      "icon": "code",
+      "title": "Web & automation",
+      "text": "Nginx hosting, DNS and SSL for 5+ company sites. Terraform IaC and AI-assisted app delivery end to end."
+    }
+  ]
+}

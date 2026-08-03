@@ -1,0 +1,55 @@
+{
+  "eyebrow": "Contact",
+  "headline": "Let's get in touch",
+  "intro": "Open to system administration, cloud and DevOps opportunities — and happy to talk shop about infrastructure either way.",
+  "channels_heading": "Direct details",
+  "channels": [
+    {
+      "icon": "mail",
+      "label": "Email",
+      "value": "febin8jose@gmail.com",
+      "href": "mailto:febin8jose@gmail.com"
+    },
+    {
+      "icon": "phone",
+      "label": "Phone",
+      "value": "+91 87140 03064",
+      "href": "tel:+918714003064"
+    },
+    {
+      "icon": "phone",
+      "label": "Alternate phone",
+      "value": "+91 80787 90010",
+      "href": "tel:+918078790010"
+    },
+    {
+      "icon": "linkedin",
+      "label": "LinkedIn",
+      "value": "febin-jose-129191232",
+      "href": "https://linkedin.com/in/febin-jose-129191232"
+    },
+    {
+      "icon": "github",
+      "label": "GitHub",
+      "value": "github.com/febin8jose",
+      "href": "https://github.com/febin8jose"
+    },
+    {
+      "icon": "location",
+      "label": "Location",
+      "value": "Kerala, India",
+      "href": ""
+    }
+  ],
+  "open_heading": "What I'm open to",
+  "open_to": [
+    "System Administrator and IT Officer roles across Windows and Linux environments",
+    "Cloud infrastructure and DevOps positions — AWS, DigitalOcean, Terraform",
+    "Server, hosting and network administration work",
+    "Conversations about infrastructure, even when there's no role attached"
+  ],
+  "response_heading": "Response time",
+  "response": "Email is the most reliable way to reach me — I usually reply within a day. For anything urgent, phone works better.",
+  "based_heading": "Based in",
+  "based_in": "Kerala, India. Open to relocation and to remote work across Indian and international time zones."
+}

@@ -1,0 +1,285 @@
+# =============================================================================
+# Sveltia CMS configuration
+# -----------------------------------------------------------------------------
+# This file tells the editor what fields exist and which files to write to.
+#
+# BEFORE FIRST USE: change `repo` below to your own GitHub repo if it differs.
+# Format is  owner/repository  — for example  febin8jose/febin8jose.github.io
+# =============================================================================
+
+backend:
+  name: github
+  repo: febin8jose/febin8jose.github.io
+  branch: main
+  # No `base_url` is needed. You sign in with a GitHub personal access token
+  # using the "Sign In with Token" button. If you ever add a non-technical
+  # editor, deploy sveltia-cms-auth and add its URL here as base_url.
+
+# Where drag-and-dropped images are committed, and how they are referenced.
+media_folder: assets/img
+public_folder: /assets/img
+
+# Commit straight to the branch. Change to "editorial_workflow" if you'd
+# rather every edit open a pull request for review first.
+publish_mode: simple
+
+collections:
+  # ---------------------------------------------------------------------------
+  - name: home
+    label: Home page
+    icon: home
+    files:
+      - name: site
+        label: Hero, identity & call to action
+        file: content/site.json
+        description: Your name, headline, photo and the numbers in the hero strip.
+        fields:
+          - { name: name, label: Full name, widget: string }
+          - { name: initials, label: Logo initials, widget: string, hint: "Two letters shown in the header badge" }
+          - { name: eyebrow, label: Small label above the headline, widget: string }
+          - { name: headline, label: Headline, widget: string }
+          - name: headline_highlight
+            label: Word to highlight in the headline
+            widget: string
+            required: false
+            hint: "Must appear exactly in the headline above. Leave empty for no highlight."
+          - { name: subrole, label: Sub-heading under the headline, widget: string }
+          - { name: intro, label: Intro paragraph, widget: text }
+          - { name: photo, label: Photo, widget: image }
+          - { name: photo_alt, label: Photo description (for screen readers), widget: string }
+          - { name: resume, label: Résumé file, widget: file }
+          - { name: location, label: Location, widget: string }
+          - { name: linkedin, label: LinkedIn URL, widget: string }
+          - { name: github, label: GitHub URL, widget: string }
+          - name: stats
+            label: Hero numbers
+            widget: list
+            summary: "{{fields.value}} — {{fields.label}}"
+            fields:
+              - { name: value, label: Number, widget: string }
+              - { name: label, label: Caption, widget: string }
+          - { name: cta_heading, label: "Closing banner: heading", widget: string }
+          - { name: cta_text, label: "Closing banner: text", widget: text }
+          - { name: cta_button, label: "Closing banner: button label", widget: string }
+
+      - name: services
+        label: "What I do (four cards)"
+        file: content/services.json
+        fields:
+          - { name: eyebrow, label: Small label, widget: string }
+          - { name: heading, label: Section heading, widget: string }
+          - { name: intro, label: Section intro, widget: text }
+          - name: items
+            label: Cards
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - name: icon
+                label: Icon
+                widget: select
+                options:
+                  [server, shield, cloud, code, network, database, lock, wrench,
+                   cap, award, mail, phone, linkedin, github, location]
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Description, widget: text }
+
+      - name: highlights
+        label: Results that mattered
+        file: content/highlights.json
+        fields:
+          - { name: eyebrow, label: Small label, widget: string }
+          - { name: heading, label: Section heading, widget: string }
+          - name: items
+            label: Cards
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Description, widget: text }
+
+  # ---------------------------------------------------------------------------
+  - name: about_page
+    label: About page
+    icon: person
+    files:
+      - name: about
+        label: About content
+        file: content/about.json
+        fields:
+          - { name: eyebrow, label: Small label, widget: string }
+          - { name: headline, label: Headline, widget: string }
+          - { name: intro, label: Intro paragraph, widget: text }
+          - { name: photo, label: Photo, widget: image }
+          - { name: photo_alt, label: Photo description, widget: string }
+          - { name: story_heading, label: "Story: heading", widget: string }
+          - name: story
+            label: "Story: paragraphs"
+            widget: list
+            field: { name: paragraph, label: Paragraph, widget: text }
+          - name: stats
+            label: At a glance
+            widget: list
+            summary: "{{fields.value}} — {{fields.label}}"
+            fields:
+              - { name: value, label: Number, widget: string }
+              - { name: label, label: Caption, widget: string }
+          - { name: cta_heading, label: "Closing banner: heading", widget: string }
+          - { name: cta_text, label: "Closing banner: text", widget: text }
+          - { name: cta_button, label: "Closing banner: button label", widget: string }
+
+  # ---------------------------------------------------------------------------
+  - name: skills_page
+    label: Skills & experience
+    icon: build
+    files:
+      - name: skills
+        label: Skills
+        file: content/skills.json
+        description: Core competency pills and the detailed skill table.
+        fields:
+          - { name: core_heading, label: "Core competencies: heading", widget: string }
+          - name: core
+            label: Core competency pills
+            widget: list
+            field: { name: item, label: Competency, widget: string }
+          - { name: detail_eyebrow, label: "Detail table: small label", widget: string }
+          - { name: detail_heading, label: "Detail table: heading", widget: string }
+          - name: groups
+            label: Skill rows
+            widget: list
+            summary: "{{fields.label}}"
+            fields:
+              - { name: label, label: Category, widget: string }
+              - { name: detail, label: Detail, widget: text }
+
+      - name: experience
+        label: Experience
+        file: content/experience.json
+        fields:
+          - { name: eyebrow, label: Small label, widget: string }
+          - { name: heading, label: Section heading, widget: string }
+          - name: jobs
+            label: Roles
+            widget: list
+            summary: "{{fields.role}} — {{fields.org}}"
+            fields:
+              - { name: role, label: Job title, widget: string }
+              - { name: org, label: Company, widget: string }
+              - { name: period, label: Dates, widget: string, hint: "e.g. Jan 2023 – Present" }
+              - { name: location, label: Location, widget: string }
+              - name: bullets
+                label: What you did
+                widget: list
+                field: { name: bullet, label: Bullet point, widget: text }
+          - { name: achievements_heading, label: "Achievements: heading", widget: string }
+          - name: achievements
+            label: Achievements
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Description, widget: text }
+
+      - name: projects
+        label: Projects
+        file: content/projects.json
+        fields:
+          - { name: eyebrow, label: Small label, widget: string }
+          - { name: heading, label: Section heading, widget: string }
+          - { name: intro, label: Section intro, widget: text }
+          - name: items
+            label: Projects
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Project name, widget: string }
+              - name: bullets
+                label: Bullet points
+                widget: list
+                field: { name: bullet, label: Bullet point, widget: text }
+              - name: tags
+                label: Technology tags
+                widget: list
+                required: false
+                field: { name: tag, label: Tag, widget: string }
+              - { name: link, label: Link, widget: string, required: false }
+              - { name: link_label, label: Link button text, widget: string, required: false }
+
+      - name: education
+        label: Education, certifications & languages
+        file: content/education.json
+        fields:
+          - { name: eyebrow, label: "Education: small label", widget: string }
+          - { name: heading, label: "Education: heading", widget: string }
+          - name: education
+            label: Education & training cards
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - name: icon
+                label: Icon
+                widget: select
+                options:
+                  [cap, award, network, server, shield, cloud, code, database,
+                   lock, wrench]
+              - { name: title, label: Title, widget: string }
+              - { name: detail, label: Detail, widget: text }
+          - { name: in_progress, label: Currently studying (one line), widget: string }
+          - { name: cert_eyebrow, label: "Certifications: small label", widget: string }
+          - { name: cert_heading, label: "Certifications: heading", widget: string }
+          - name: certifications
+            label: Certification cards
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: detail, label: Status, widget: string }
+          - { name: learning_heading, label: "Currently learning: heading", widget: string }
+          - name: learning
+            label: Currently learning pills
+            widget: list
+            field: { name: item, label: Topic, widget: string }
+          - { name: languages_heading, label: "Languages: heading", widget: string }
+          - name: languages
+            label: Languages
+            widget: list
+            field: { name: item, label: Language, widget: string }
+
+  # ---------------------------------------------------------------------------
+  - name: contact_page
+    label: Contact page
+    icon: mail
+    files:
+      - name: contact
+        label: Contact details
+        file: content/contact.json
+        fields:
+          - { name: eyebrow, label: Small label, widget: string }
+          - { name: headline, label: Headline, widget: string }
+          - { name: intro, label: Intro paragraph, widget: text }
+          - { name: channels_heading, label: "Contact list: heading", widget: string }
+          - name: channels
+            label: Ways to reach you
+            widget: list
+            summary: "{{fields.label}} — {{fields.value}}"
+            fields:
+              - name: icon
+                label: Icon
+                widget: select
+                options: [mail, phone, linkedin, github, location, code, cloud]
+              - { name: label, label: Small caption, widget: string }
+              - { name: value, label: Displayed text, widget: string }
+              - name: href
+                label: Link
+                widget: string
+                required: false
+                hint: "mailto:you@example.com, tel:+91..., or a https:// URL. Leave empty for plain text."
+          - { name: open_heading, label: "Open to: heading", widget: string }
+          - name: open_to
+            label: What you're open to
+            widget: list
+            field: { name: item, label: Item, widget: text }
+          - { name: response_heading, label: "Response time: heading", widget: string }
+          - { name: response, label: "Response time: text", widget: text }
+          - { name: based_heading, label: "Based in: heading", widget: string }
+          - { name: based_in, label: "Based in: text", widget: text }

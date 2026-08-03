@@ -1,0 +1,38 @@
+{
+  "eyebrow": "Background",
+  "heading": "Education & training",
+  "education": [
+    {
+      "icon": "cap",
+      "title": "BSc Computer Science",
+      "detail": "Prajyoti Niketan College, Calicut University · Kerala, India · 2021"
+    },
+    {
+      "icon": "award",
+      "title": "Red Hat Linux Training",
+      "detail": "Course completed — Linux system administration fundamentals."
+    },
+    {
+      "icon": "network",
+      "title": "CCNA Networking Training",
+      "detail": "Course completed — routing, switching and network fundamentals."
+    }
+  ],
+  "in_progress": "AWS Certified Cloud Practitioner.",
+  "cert_eyebrow": "Certifications",
+  "cert_heading": "Training & certifications",
+  "certifications": [
+    { "title": "Red Hat Linux Training", "detail": "Course completion" },
+    { "title": "CCNA Networking Training", "detail": "Course completion" },
+    { "title": "AWS Certified Cloud Practitioner", "detail": "Currently preparing" }
+  ],
+  "learning_heading": "Currently learning",
+  "learning": [
+    "CI/CD with GitHub Actions",
+    "Git branching workflows",
+    "Terraform modules",
+    "AWS Cloud Practitioner"
+  ],
+  "languages_heading": "Languages",
+  "languages": ["English", "Malayalam", "Tamil", "Hindi"]
+}

@@ -1,0 +1,84 @@
+{
+  "core_heading": "Core competencies",
+  "core": [
+    "Active Directory & Group Policy",
+    "Microsoft 365 / Exchange Admin",
+    "FortiGate Firewall & VPN",
+    "Windows & Linux Server Admin",
+    "Endpoint Security (K7)",
+    "Backup & Recovery (Acronis)",
+    "Cloud Infrastructure (AWS / DO)",
+    "Website Hosting, DNS & SSL",
+    "L1 / L2 Technical Support",
+    "Network & Access Management",
+    "IT Asset Management",
+    "Docker & Containers",
+    "Terraform (IaC)",
+    "Git & GitHub",
+    "AI-Assisted Web & Automation"
+  ],
+  "detail_eyebrow": "Detail",
+  "detail_heading": "Technical skills",
+  "groups": [
+    {
+      "label": "Directory & identity",
+      "detail": "Active Directory (on-premise) — user and group creation, password resets, Group Policy (wallpaper, security policies)."
+    },
+    {
+      "label": "Microsoft 365",
+      "detail": "Mailbox creation, password resets, authentication, mail flow, forwarding, DKIM / DMARC / SPF, Outlook mailbox backup."
+    },
+    {
+      "label": "Firewall & network",
+      "detail": "FortiGate — firewall rules, VPN user creation, network access policies. LAN/WAN, DNS, DHCP, TCP/IP."
+    },
+    {
+      "label": "Endpoint security",
+      "detail": "K7 Endpoint Security — console-based control, installation, endpoint group creation, security policy management."
+    },
+    {
+      "label": "Backup & recovery",
+      "detail": "Acronis Backup — installation, policy creation, scheduling and restore. DigitalOcean snapshots."
+    },
+    {
+      "label": "Cloud platforms",
+      "detail": "AWS (EC2, VPC, IAM, S3) · DigitalOcean (droplets, resize, snapshots) · Hostinger VPS · Oracle Cloud."
+    },
+    {
+      "label": "Web & hosting",
+      "detail": "GoDaddy (domains, DNS, Deluxe hosting) · WordPress · Nginx · SSL installation and renewal · 5+ live websites."
+    },
+    {
+      "label": "Containers",
+      "detail": "Docker — server maintenance and SSL renewal on Dockerized environments. Docker Compose (self-learning)."
+    },
+    {
+      "label": "Infrastructure as code",
+      "detail": "Terraform — provisioned VPC with public/private subnets, EC2, database layer, IAM roles and remote S3 state."
+    },
+    {
+      "label": "Version control",
+      "detail": "Git — add, commit, push, pull; branching and pull requests. GitHub repository management."
+    },
+    {
+      "label": "Servers",
+      "detail": "3 base servers + 6 Windows Server + 4 Ubuntu Linux — installation, configuration, patching, security."
+    },
+    {
+      "label": "AI & automation",
+      "detail": "AI-assisted website creation and hosting, Terraform scripting acceleration, workflow automation."
+    },
+    {
+      "label": "Operating systems",
+      "detail": "Windows Server 2016 / 2019 · Windows 10 / 11 · Ubuntu Linux (SSH, Bash)."
+    },
+    {
+      "label": "Support & assets",
+      "detail": "L1 / L2 helpdesk · laptop and device provisioning · printer and scanner support · IT asset inventory."
+    },
+    {
+      "label": "Currently learning",
+      "detail": "CI/CD (GitHub Actions) · Git branching workflows · Terraform modules · AWS Cloud Practitioner (preparing)."
+    }
+  ]
+}
